@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VG Services - ValuePoint Grocery | Telangana B2B Supply</title>
+  <meta name="description" content="VG Services - ValuePoint Grocery. CEO: Shanigaram Venu (శనిగరం వేణు). B2B grocery supply for kirana shops across Telangana. Contact: 9908981006." />
+  <style>
+    :root {
+      --bg1: #e8f9ef;
+      --bg2: #dcfce7;
+      --orange: #ea580c;
+      --orange-soft: #ffedd5;
+      --green-dark: #14532d;
+      --text: #1f2937;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: linear-gradient(135deg, var(--bg1), var(--bg2), var(--orange-soft));
+      color: var(--text);
+      min-height: 100vh;
+      padding: 24px 16px;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; }
+    header {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;
+      background: #ffffffd9; border: 1px solid #bbf7d0; border-radius: 18px; padding: 16px 22px;
+      box-shadow: 0 10px 30px rgba(20, 83, 45, 0.08);
+    }
+    .brand h1 { font-size: 1.45rem; color: var(--green-dark); }
+    .badge {
+      display: inline-block; margin-top: 4px; background: var(--orange-soft); color: var(--orange);
+      font-weight: 700; font-size: 0.85rem; padding: 4px 10px; border-radius: 999px;
+    }
+    .btn-lang {
+      background: var(--orange); color: #fff; border: none; border-radius: 10px;
+      padding: 10px 16px; font-weight: 700; cursor: pointer;
+    }
+    .card {
+      margin-top: 20px; background: #ffffffeb; border: 1px solid #bbf7d0;
+      border-radius: 22px; padding: 26px; box-shadow: 0 12px 32px rgba(20, 83, 45, 0.08);
+    }
+    .hero { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 24px; align-items: center; }
+    @media (max-width: 720px) { .hero { grid-template-columns: 1fr; } }
+    .hero h2 { font-size: 1.85rem; color: var(--green-dark); margin-bottom: 12px; }
+    .hero p { line-height: 1.7; margin-bottom: 14px; }
+    .ceo-box {
+      background: #f0fdf4; border-left: 5px solid var(--orange);
+      padding: 14px 16px; border-radius: 12px; margin-bottom: 16px;
+    }
+    .cta {
+      display: inline-block; background: var(--orange); color: #fff; text-decoration: none;
+      padding: 12px 20px; border-radius: 12px; font-weight: 700;
+    }
+    .photo-box img {
+      width: 100%; border-radius: 18px; border: 3px solid var(--orange);
+      object-fit: cover; object-position: top; display: block;
+    }
+    footer {
+      text-align: center; margin-top: 22px; font-size: 0.9rem; color: var(--green-dark);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <h1 id="title">VG Services - ValuePoint Grocery</h1>
+        <span class="badge" id="badge">ValuePoint Grocery • B2B Wholesale</span>
+      </div>
+      <button class="btn-lang" id="langBtn" onclick="toggleLang()">English</button>
+    </header>
+
+    <section class="card hero">
+      <div>
+        <h2 id="heading">తెలంగాణ అంతటా కిరాణా షాపులకు B2B సప్లై</h2>
+        <p id="desc">
+          <strong>VG Services - ValuePoint Grocery</strong> తెలంగాణలోని అన్ని కిరాణా షాపులకు నమ్మకమైన B2B హోల్‌సేల్ సప్లై అందిస్తుంది.
+        </p>
+        <div class="ceo-box">
+          <div id="ceoLine"><strong>CEO:</strong> శనిగరం వేణు (Shanigaram Venu)</div>
+          <div id="phoneLine"><strong>Phone:</strong> 9908981006</div>
+        </div>
+        <a class="cta" id="callBtn" href="tel:+919908981006">కాల్ చేయండి: 9908981006</a>
+      </div>
+      <div class="photo-box">
+        <img src="file_0000000017cc82118681890b7f9f67c73.png" alt="Shanigaram Venu - CEO, VG Services" />
+      </div>
+    </section>
+
+    <footer id="footer">© 2026 VG Services - ValuePoint Grocery • Telangana, India</footer>
+  </div>
+
+  <script>
+    let isTe = true;
+    function toggleLang() {
+      isTe = !isTe;
+      document.getElementById('langBtn').textContent = isTe ? 'English' : 'తెలుగు';
+      document.getElementById('heading').textContent = isTe
+        ? 'తెలంగాణ అంతటా కిరాణా షాపులకు B2B సప్లై'
+        : 'B2B Grocery Supply for Kirana Shops Across Telangana';
+      document.getElementById('desc').innerHTML = isTe
+        ? '<strong>VG Services - ValuePoint Grocery</strong> తెలంగాణలోని అన్ని కిరాణా షాపులకు నమ్మకమైన B2B హోల్‌సేల్ సప్లై అందిస్తుంది.'
+        : '<strong>VG Services - ValuePoint Grocery</strong> provides reliable B2B wholesale supply to kirana stores across Telangana.';
+      document.getElementById('ceoLine').innerHTML = isTe
+        ? '<strong>CEO:</strong> శనిగరం వేణు (Shanigaram Venu)'
+        : '<strong>CEO:</strong> Shanigaram Venu';
+      document.getElementById('callBtn').textContent = isTe
+        ? 'కాల్ చేయండి: 9908981006'
+        : 'Call Now: 9908981006';
+    }
+  </script>
+</body>
+</html>
